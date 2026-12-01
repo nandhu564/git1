@@ -1,0 +1,38 @@
+# iot-workshop
+# To-Do List App
+
+A simple web app for adding and managing daily tasks.
+
+## Features
+
+- Add new tasks
+- Mark tasks as completed
+- Delete tasks
+- Filter tasks by All, Active, or Completed
+- Save tasks in the browser so they remain after refreshing the page
+
+## How to Run
+
+1. Download or clone this repository.
+2. Open the project folder.
+3. Open `index.html` in a web browser.
+
+## Built With
+
+- HTML
+- CSS
+- JavaScript
+- Browser Local Storage
+
+## Team
+
+**Team 7 – Peace**
+
+- Team member  1:nandhushree.c
+- Team member 2: shajiya banu
+- Team member 2: sadiya anjum
+- Team member 3: misbha siddiqa
+
+## Project
+
+This project was created as a team exercise to practise building a web app and collaborating with GitHub.
